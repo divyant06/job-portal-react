@@ -1,0 +1,137 @@
+[
+  {
+    "id": 1,
+    "title": "Senior Frontend Developer",
+    "company": "TechVision Inc.",
+    "location": "San Francisco, CA",
+    "salary": "$140,000 - $180,000",
+    "type": "Full-time",
+    "description": "We are looking for an experienced Frontend Developer with deep expertise in React and modern UI/UX principles."
+  },
+  {
+    "id": 2,
+    "title": "Backend Engineer (Go)",
+    "company": "CloudScale Systems",
+    "location": "Remote",
+    "salary": "$130,000 - $160,000",
+    "type": "Remote",
+    "description": "Join our infrastructure team to build scalable microservices using Go and Kubernetes."
+  },
+  {
+    "id": 3,
+    "title": "Product Designer",
+    "company": "CreativeFlow",
+    "location": "New York, NY",
+    "salary": "$110,000 - $145,000",
+    "type": "Full-time",
+    "description": "Seeking a talented Product Designer to lead design initiatives for our flagship SaaS platform. Must have a strong portfolio."
+  },
+  {
+    "id": 4,
+    "title": "Data Scientist",
+    "company": "Analytica AI",
+    "location": "Austin, TX",
+    "salary": "$125,000 - $170,000",
+    "type": "Full-time",
+    "description": "Work on cutting-edge machine learning models to analyze consumer behavior and optimize recommendations."
+  },
+  {
+    "id": 5,
+    "title": "Full Stack Developer",
+    "company": "StartupX",
+    "location": "Remote",
+    "salary": "$115,000 - $150,000",
+    "type": "Remote",
+    "description": "Looking for a versatile Full Stack Developer proficient in React, Node.js, and PostgreSQL to build out our MVP."
+  },
+  {
+    "id": 6,
+    "title": "DevOps Engineer",
+    "company": "Global Networks",
+    "location": "Chicago, IL",
+    "salary": "$135,000 - $175,000",
+    "type": "Full-time",
+    "description": "Maintain and scale our AWS infrastructure, CI/CD pipelines, and ensuring 99.99% uptime of our core services."
+  },
+  {
+    "id": 7,
+    "title": "Mobile App Developer (iOS)",
+    "company": "Appify",
+    "location": "Remote",
+    "salary": "$120,000 - $160,000",
+    "type": "Remote",
+    "description": "Experienced Swift developer needed to build and maintain user-facing features on our top-ranked iOS application."
+  },
+  {
+    "id": 8,
+    "title": "UX Writer",
+    "company": "FinancePro",
+    "location": "London, UK",
+    "salary": "$90,000 - $120,000",
+    "type": "Full-time",
+    "description": "Craft clear, concise, and engaging copy for our financial application interfaces and user communications."
+  },
+  {
+    "id": 9,
+    "title": "Backend Developer (Python)",
+    "company": "DataStream",
+    "location": "Remote",
+    "salary": "$110,000 - $140,000",
+    "type": "Remote",
+    "description": "Develop and optimize high-throughput data pipelines using Python, FastAPI, and Apache Kafka."
+  },
+  {
+    "id": 10,
+    "title": "VP of Engineering",
+    "company": "ScaleUp Partners",
+    "location": "Boston, MA",
+    "salary": "$200,000 - $250,000",
+    "type": "Full-time",
+    "description": "We need a visionary engineering leader to manage multiple squads and guide our technical strategy over the next 3 years."
+  },
+  {
+    "id": 11,
+    "title": "Quality Assurance Automation Engineer",
+    "company": "SecureTech",
+    "location": "Seattle, WA",
+    "salary": "$95,000 - $130,000",
+    "type": "Full-time",
+    "description": "Write automated test scripts using Cypress and Selenium to ensure the highest quality of our security products."
+  },
+  {
+    "id": 12,
+    "title": "React Native Developer",
+    "company": "HealthSync",
+    "location": "Remote",
+    "salary": "$125,000 - $165,000",
+    "type": "Remote",
+    "description": "Build high-performance, cross-platform mobile experiences for our healthcare application using React Native."
+  },
+  {
+    "id": 13,
+    "title": "Cloud Architect",
+    "company": "Enterprise Solutions",
+    "location": "Denver, CO",
+    "salary": "$160,000 - $210,000",
+    "type": "Full-time",
+    "description": "Design secure, reliable, and scalable cloud solutions for our enterprise clients, leveraging Azure and GCP."
+  },
+  {
+    "id": 14,
+    "title": "Technical Support Engineer",
+    "company": "HelpDesk Pro",
+    "location": "Remote",
+    "salary": "$70,000 - $95,000",
+    "type": "Remote",
+    "description": "Provide tier 3 technical support, diagnose complex issues, and work closely with engineering to resolve customer bugs."
+  },
+  {
+    "id": 15,
+    "title": "Marketing Operations Manager",
+    "company": "GrowthLoop",
+    "location": "Austin, TX",
+    "salary": "$100,000 - $135,000",
+    "type": "Full-time",
+    "description": "Lead our marketing tech stack integration and optimize our campaigns for user acquisition and retention."
+  }
+]
